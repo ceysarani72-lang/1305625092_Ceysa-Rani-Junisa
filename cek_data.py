@@ -1,6 +1,6 @@
 import pandas as pd
 
-df = pd.read_csv("customer_shopping_data.csv.zip", sep=",")
+df = pd.read_csv("customer_shopping_data.csv", sep=",")
 
 print("Ukuran data (baris, kolom):", df.shape)
 print("\n5 baris pertama:")
