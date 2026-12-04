@@ -1,0 +1,4 @@
+payment_method,jumlah_transaksi,total_kuantitas,total_pendapatan,rata_rata_pendapatan,porsi_persen
+Cash,44447,133370,112832243.02,2538.58,44.86
+Credit Card,34931,105045,88077123.77,2521.46,35.02
+Debit Card,20079,60297,50596427.46,2519.87,20.12
