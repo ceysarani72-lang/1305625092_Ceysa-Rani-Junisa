@@ -1,6 +1,6 @@
-kategori_peringkat,item,nilai,porsi_persen
-Bulan dengan Pendapatan Tertinggi,2021-07,10311119.68,4.1
-Tahun dengan Pendapatan Tertinggi,2022,115436814.08,45.9
-Kategori Produk Porsi Terbesar,Clothing,113996791.04,45.33
-Shopping Mall Porsi Terbesar,Mall Of Istanbul,50872481.68,20.23
-Transaksi Tunggal Nilai Tertinggi,I251006 (Technology),26250.0,0.0104
+indikator,item,nilai,porsi_persen
+Bulan Pendapatan Tertinggi,2021-07,10311119.68,4.1
+Tahun Pendapatan Tertinggi,2022,115436814.08,45.9
+Kategori Porsi Terbesar,Clothing,113996791.04,45.33
+Mall Porsi Terbesar,Mall Of Istanbul,50872481.68,20.23
+Transaksi Tunggal Tertinggi,I251006 (Technology),26250.0,0.0104
